@@ -1,0 +1,8 @@
+.venv/
+deepseek-v2/
+__pycache__/
+.agent_backups/
+backups/
+*.log
+karthik
+karthik.pub
