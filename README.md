@@ -24,6 +24,7 @@ graph TD
 1. Install Python 3.12
 2. Run `pip install -r requirements.txt`
 
+NOTE : IT REQUIRES AMD DROPLETS FOR GPU AND LLM (bearer token) and venv with all modules.
 #!/usr/bin/env python3
 """
 Summary of new interactive approval and code change features.
