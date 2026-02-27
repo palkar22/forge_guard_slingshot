@@ -12,6 +12,13 @@ graph TD
     Root --> tests
 ```
 
+<img width="1500" height="526" alt="image" src="https://github.com/user-attachments/assets/86f971c3-a270-4ca4-ae9e-23b20bc67b02" />
+
+
+<img width="966" height="660" alt="image" src="https://github.com/user-attachments/assets/4fa36500-a5b5-40bc-892f-a22dc7b802f6" />
+
+
+<img width="1423" height="645" alt="image" src="https://github.com/user-attachments/assets/e75b06ac-87a1-4556-844b-13a287d52d40" />
 
 # 🚀 Setup
 1. Install Python 3.12
